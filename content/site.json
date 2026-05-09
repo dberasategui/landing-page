@@ -1,0 +1,222 @@
+{
+  "brand": {
+    "name": "Nimbus",
+    "logoLabel": "Nimbus",
+    "tagline": "Operate customer workflows with clarity."
+  },
+  "nav": [
+    { "label": "Features", "href": "#features" },
+    { "label": "Benefits", "href": "#benefits" },
+    { "label": "Stories", "href": "#testimonials" },
+    { "label": "Pricing", "href": "#pricing" },
+    { "label": "FAQ", "href": "#faq" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "eyebrow": "Built for modern SaaS teams",
+    "title": "Ship a premium customer experience—without the overhead.",
+    "subtitle": "Automate onboarding, billing touchpoints, and success workflows in one calm, composable platform.",
+    "primaryCta": { "label": "Start free trial", "href": "#pricing" },
+    "secondaryCta": { "label": "Talk to sales", "href": "#contact" },
+    "metrics": [
+      { "label": "Avg. time-to-value", "value": "9 days" },
+      { "label": "CSAT lift", "value": "+27%" },
+      { "label": "Manual tickets avoided", "value": "41%" }
+    ]
+  },
+  "logoStrip": {
+    "title": "Trusted by teams who ship weekly",
+    "logos": ["Northwind", "Acme", "Brightline", "Orbital", "Signal"]
+  },
+  "features": {
+    "id": "features",
+    "title": "Everything you need to orchestrate growth",
+    "subtitle": "Composable primitives that scale from landing page to full product surface.",
+    "items": [
+      {
+        "title": "Workflow automation",
+        "description": "Branching playbooks with approvals, SLAs, and human-in-the-loop escalations.",
+        "icon": "workflow"
+      },
+      {
+        "title": "Unified customer profile",
+        "description": "Segment intent, health, and billing context in one actionable timeline.",
+        "icon": "users"
+      },
+      {
+        "title": "Insights that explain variance",
+        "description": "Cohort-ready analytics with anomaly alerts—not vanity dashboards.",
+        "icon": "chart"
+      },
+      {
+        "title": "Enterprise-grade controls",
+        "description": "SSO, audit trails, and split environments without slowing teams down.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "benefits": {
+    "id": "benefits",
+    "title": "Why teams switch to Nimbus",
+    "subtitle": "Designed for operators who care about craft and conversion.",
+    "items": [
+      {
+        "title": "Faster iteration loops",
+        "description": "Ship experiments safely with feature flags and staged rollouts baked in.",
+        "bullets": ["Preview URLs per branch", "Guardrails for risky changes"],
+        "align": "left"
+      },
+      {
+        "title": "Revenue-aligned workflows",
+        "description": "Connect product signals to renewal risk before it hits the forecast.",
+        "bullets": ["Usage rollups", "Expansion triggers"],
+        "align": "right"
+      },
+      {
+        "title": "Delightful defaults",
+        "description": "Accessible components, keyboard flows, and motion that respects reduced motion.",
+        "bullets": ["WCAG-minded patterns", "Motion budgets"],
+        "align": "left"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "Loved by builders and buyers alike",
+    "subtitle": "Real outcomes from teams running complex customer journeys.",
+    "items": [
+      {
+        "quote": "We replaced three stitched tools. CS escalations dropped within the first month.",
+        "name": "Priya Desai",
+        "role": "VP Customer Experience",
+        "company": "Brightline"
+      },
+      {
+        "quote": "Finally a stack that feels premium out of the box—without hiring a frontend guild.",
+        "name": "Marcus Chen",
+        "role": "Head of Product",
+        "company": "Orbital"
+      },
+      {
+        "quote": "We stood up enterprise onboarding flows in days, not quarters.",
+        "name": "Sofia Alvarez",
+        "role": "COO",
+        "company": "Northwind"
+      }
+    ]
+  },
+  "pricing": {
+    "id": "pricing",
+    "title": "Transparent pricing that scales with you",
+    "subtitle": "Start lean. Upgrade when execution—not promises—demands it.",
+    "billingToggle": { "monthly": "Monthly", "annual": "Annual (save ~20%)" },
+    "plans": [
+      {
+        "id": "starter",
+        "name": "Starter",
+        "description": "For founders validating PMF with a crisp customer journey.",
+        "highlight": false,
+        "cta": { "label": "Start trial", "href": "#contact" },
+        "features": ["Up to 3 seats", "Core workflows", "Email support"],
+        "priceMonthly": 49,
+        "priceAnnual": 39
+      },
+      {
+        "id": "growth",
+        "name": "Growth",
+        "description": "For teams coordinating sales, success, and product signals weekly.",
+        "highlight": true,
+        "cta": { "label": "Start trial", "href": "#contact" },
+        "features": [
+          "Up to 25 seats",
+          "Automation + approvals",
+          "Analytics pack",
+          "Priority support"
+        ],
+        "priceMonthly": 149,
+        "priceAnnual": 119
+      },
+      {
+        "id": "enterprise",
+        "name": "Enterprise",
+        "description": "Security, controls, and integrations for regulated industries.",
+        "highlight": false,
+        "cta": { "label": "Talk to sales", "href": "#contact" },
+        "features": ["SSO / SCIM", "Audit trails", "Dedicated CSM", "Custom SLA"],
+        "priceMonthly": null,
+        "priceAnnual": null,
+        "customPriceLabel": "Custom"
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "Questions, answered",
+    "subtitle": "Straightforward facts about rollout, security, and fit.",
+    "items": [
+      {
+        "question": "How fast can we go live?",
+        "answer": "Most teams ship a first workflow in under a week using templates and guided onboarding."
+      },
+      {
+        "question": "Do you support SSO?",
+        "answer": "Yes—SAML SSO and SCIM provisioning are available on Enterprise with audit-friendly controls."
+      },
+      {
+        "question": "Where is data hosted?",
+        "answer": "Production workloads run on regional cloud providers with encryption in transit and at rest."
+      },
+      {
+        "question": "Can we export our data?",
+        "answer": "You can export structured records via API or scheduled dumps—no hostage tactics."
+      }
+    ]
+  },
+  "ctaMid": {
+    "title": "Ready to see it on your stack?",
+    "subtitle": "Spin up a sandbox org and invite stakeholders in minutes.",
+    "primaryCta": { "label": "Get started", "href": "#pricing" },
+    "secondaryCta": { "label": "Book a walkthrough", "href": "#contact" }
+  },
+  "contact": {
+    "id": "contact",
+    "title": "Tell us what you are building",
+    "subtitle": "We respond within one business day. No spam, no endless nurture loops.",
+    "labels": {
+      "name": "Name",
+      "email": "Work email",
+      "company": "Company",
+      "message": "How can we help?",
+      "submit": "Send message",
+      "success": "Thanks—your note is on its way.",
+      "error": "Something went wrong. Please try again."
+    },
+    "aside": {
+      "title": "Prefer email?",
+      "body": "Reach the team directly—we route product questions to builders, not bots.",
+      "email": "hello@example.com"
+    }
+  },
+  "footer": {
+    "tagline": "Operate workflows customers feel.",
+    "columns": [
+      {
+        "title": "Product",
+        "links": [
+          { "label": "Features", "href": "#features" },
+          { "label": "Pricing", "href": "#pricing" },
+          { "label": "Security", "href": "#faq" }
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          { "label": "Contact", "href": "#contact" },
+          { "label": "Privacy", "href": "/privacy" },
+          { "label": "Terms", "href": "/terms" }
+        ]
+      }
+    ],
+    "legal": "© {year} Nimbus. All rights reserved."
+  }
+}
