@@ -1,22 +1,17 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Production-oriented marketing site: **Next.js** (App Router), **Tailwind**, **shadcn/ui**, **Framer Motion**. **AI assistants and contributors:** see **[AGENTS.md](./AGENTS.md)** for structure, commands, and conventions.
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies and run the dev server (**pnpm**):
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). Copy [`.env.example`](./.env.example) to `.env.local` and set `NEXT_PUBLIC_SITE_URL` as needed.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Edit marketing copy in [`content/site.json`](./content/site.json) (schema in [`lib/site.ts`](./lib/site.ts)). The home page is [`app/(marketing)/page.tsx`](./app/%28marketing%29/page.tsx).
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
